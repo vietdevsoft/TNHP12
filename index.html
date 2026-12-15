@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Ôn tập 500 câu hỏi Giáo dục Quốc phòng và An ninh, Học phần 1 và 2.">
+  <title>GDQP&AN · Ôn tập trắc nghiệm</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/questions.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/quiz.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung chính</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Điều hướng chính">
+      <a class="brand" href="#home" data-nav="home" aria-label="GDQP và AN — Trang chủ">
+        <span class="brand-mark" aria-hidden="true">QP</span>
+        <span><strong>GDQP<span class="brand-accent">&amp;AN</span></strong><small>Ôn tập trắc nghiệm</small></span>
+      </a>
+      <nav class="nav" aria-label="Mục chính">
+        <button type="button" data-nav="home" class="nav-item"><span class="nav-icon" aria-hidden="true">▦</span> Ôn tập</button>
+        <button type="button" data-nav="history" class="nav-item"><span class="nav-icon" aria-hidden="true">◷</span> Lịch sử</button>
+        <button type="button" data-nav="weak" class="nav-item"><span class="nav-icon" aria-hidden="true">↻</span> Câu hay sai</button>
+      </nav>
+      <div class="sidebar-footer">
+        <button type="button" data-action="theme" class="theme-button"><span id="theme-symbol" aria-hidden="true">☾</span><span id="theme-label">Chế độ tối</span></button>
+        <p>Dữ liệu lưu trên thiết bị này.</p>
+      </div>
+    </aside>
+    <main id="main" class="main" tabindex="-1">
+      <div id="storage-warning" class="notice warning" role="status" hidden></div>
+      <div id="screen"></div>
+    </main>
+  </div>
+  <dialog id="confirm-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-desc">
+    <h2 id="dialog-title"></h2>
+    <p id="dialog-desc"></p>
+    <div class="dialog-actions">
+      <button type="button" class="btn secondary" data-action="cancel-dialog">Hủy</button>
+      <button type="button" class="btn primary" id="dialog-confirm" data-action="confirm-dialog">Xác nhận</button>
+    </div>
+  </dialog>
+  <noscript><p class="notice warning">Vui lòng bật JavaScript để sử dụng bộ câu hỏi và chức năng ôn tập.</p></noscript>
+</body>
+</html>
